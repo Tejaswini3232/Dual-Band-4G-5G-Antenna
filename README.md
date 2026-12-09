@@ -111,7 +111,3 @@ Electronics and Telecommunication Engineering
 
 ------------------------------------------------------------------------
 
-*This README summarizes the design specifications and results reported
-in the project documentation and research paper. Refer to the
-publication for the complete methodology, figures, and experimental
-discussion.*
